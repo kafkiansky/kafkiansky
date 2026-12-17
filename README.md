@@ -1,7 +1,7 @@
 #### Recent Contributions
 
-- [kafkiansky/kafkiansky.github.io](https://github.com/kafkiansky/kafkiansky.github.io) -  (6 days ago)
-- [thesis-php/kafka](https://github.com/thesis-php/kafka) - Feature complete, pure async PHP library for Kafka. (1 week ago)
+- [kafkiansky/kafkiansky.github.io](https://github.com/kafkiansky/kafkiansky.github.io) -  (1 week ago)
+- [thesis-php/kafka](https://github.com/thesis-php/kafka) - Feature complete, pure async PHP library for Kafka. (2 weeks ago)
 - [thesis-php/protobuf](https://github.com/thesis-php/protobuf) - A modern strictly typed full-featured serializer for Google&#39;s protocol buffers  (3 weeks ago)
 
 ---
