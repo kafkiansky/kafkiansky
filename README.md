@@ -1,7 +1,7 @@
 #### Recent Contributions
 
-- [thesis-php/thesis](https://github.com/thesis-php/thesis) - An async PHP ecosystem with structured concurrency: HTTP, AMQP, and Postgres. (1 day ago)
 - [thesis-php/async](https://github.com/thesis-php/async) - Native structured concurrency for PHP. (1 day ago)
+- [thesis-php/thesis](https://github.com/thesis-php/thesis) - An async PHP ecosystem with structured concurrency: HTTP, AMQP, and Postgres. (1 day ago)
 - [thesis-php/kafka](https://github.com/thesis-php/kafka) - Kafka client in pure PHP: batching, transactions, group and direct consumers, SASL and TLS. (1 day ago)
 
 ---
